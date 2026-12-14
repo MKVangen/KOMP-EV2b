@@ -65,4 +65,9 @@ Manufacturer product pages for the SoM, display bridge, USB hub, ADC, level tran
 - [LCD model label](../images/9422-lcd-label.jpg), [display bridge](../images/9442-display-bridge.jpg), [LCD cable](../images/9430-lcd-cable.jpg)
 - [USB hub](../images/9443-usb-hub.jpg), [ADC and translator area](../images/9444-adc-level-translator.jpg), [underside translator](../images/9451-underside-level-translator.jpg)
 - [Camera board](../images/9424-camera-board.jpg), [cellular antennas](../images/9425-cellular-antennas.jpg), [speaker](../images/9427-speaker.jpg), [rotary control](../images/9429-rotary-control.jpg)
-
+- [Pair of Molex 146153 Wi-Fi antennas and nearby rotary control](../images/9426-wifi-antennas.jpg)
+- [H&D Wireless SPB228-D module and antenna connectors](../images/9434-wireless-module.jpg)
+- [Carrier DC input, 12 V / 4 A marking and nearby components](../images/9435-carrier-power-input.jpg)
+- [EV2b Main rev 03 marking and PCB date 13/10/2020](../images/9436-carrier-revision.jpg)
+- [Carrier area exposed with the cellular modem removed](../images/9440-carrier-modem-removed.jpg)
+- [DART-SD410 rev 1.01 top side, heatsink and module marking](../images/9441-som-top.jpg)

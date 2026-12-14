@@ -2,6 +2,14 @@
 
 Original photographs from the 13 December 2026 inspection. Cropped where appropriate; visible identifiers and machine-readable codes masked where identified. Source metadata removed. File prefixes retain the original photograph number. Black rectangles are privacy redactions, not physical features. These photographs document physical construction, not electrical test results.
 
+### 9413 — Rear product label and DC input; individual unit code and QR code masked.
+
+![Rear product label and DC input; individual unit code and QR code masked.](9413-product-label.jpg)
+
+### 9414 — Two stacked USB-A connector blocks and SIM slot.
+
+![Two stacked USB-A connector blocks and SIM slot.](9414-external-ports.jpg)
+
 ### 9416 — Front of the unit, with display, speaker grille and rotary control.
 
 ![Front of the unit, with display, speaker grille and rotary control.](9416-front.jpg)
@@ -30,6 +38,10 @@ Original photographs from the 13 December 2026 inspection. Cropped where appropr
 
 ![Molex cellular antenna pair.](9425-cellular-antennas.jpg)
 
+### 9426 — Pair of Molex 146153 Wi-Fi antennas and nearby rotary control.
+
+![Pair of Molex 146153 Wi-Fi antennas and nearby rotary control.](9426-wifi-antennas.jpg)
+
 ### 9427 — Visaton speaker label and terminals.
 
 ![Visaton speaker label and terminals.](9427-speaker.jpg)
@@ -46,9 +58,29 @@ Original photographs from the 13 December 2026 inspection. Cropped where appropr
 
 ![Carrier board top side, major modules and connectors.](9432-carrier-top.jpg)
 
+### 9434 — H&D Wireless SPB228-D module and antenna connectors.
+
+![H&D Wireless SPB228-D module and antenna connectors.](9434-wireless-module.jpg)
+
+### 9435 — Carrier DC input, 12 V / 4 A marking and nearby components.
+
+![Carrier DC input, 12 V / 4 A marking and nearby components.](9435-carrier-power-input.jpg)
+
+### 9436 — EV2b Main rev 03 marking and PCB date 13/10/2020.
+
+![EV2b Main rev 03 marking and PCB date 13/10/2020.](9436-carrier-revision.jpg)
+
 ### 9439 — Quectel LTE modem, underside and model marking.
 
 ![Quectel LTE modem, underside and model marking.](9439-lte-modem.jpg)
+
+### 9440 — Carrier area exposed with the cellular modem removed.
+
+![Carrier area exposed with the cellular modem removed.](9440-carrier-modem-removed.jpg)
+
+### 9441 — DART-SD410 rev 1.01 top side, heatsink and module marking.
+
+![DART-SD410 rev 1.01 top side, heatsink and module marking.](9441-som-top.jpg)
 
 ### 9442 — U16 display bridge close-up.
 
@@ -74,9 +106,25 @@ Original photographs from the 13 December 2026 inspection. Cropped where appropr
 
 ![U27 level translator.](9451-underside-level-translator.jpg)
 
+### 9452 — Carrier underside: TP8, TP11 and TP18 markings.
+
+![Carrier underside: TP8, TP11 and TP18 markings.](9452-power-reset-test-points.jpg)
+
+### 9453 — Carrier underside: TP1 VCC_1V8_LVDS and TP31 GND.
+
+![Carrier underside: TP1 VCC_1V8_LVDS and TP31 GND.](9453-lvds-ground-test-points.jpg)
+
 ### 9454 — UART TX/RX, GND and neighbouring labels.
 
 ![UART TX/RX, GND and neighbouring labels.](9454-uart-test-points.jpg)
+
+### 9455 — UART TX/RX pads and nearby U17 and U6 markings.
+
+![UART TX/RX pads and nearby U17 and U6 markings.](9455-uart-ic-closeup.jpg)
+
+### 9456 — TP27 LOCAL_PWR and adjacent components.
+
+![TP27 LOCAL_PWR and adjacent components.](9456-local-power-test-point.jpg)
 
 ### 9458 — Internal assembly after carrier reinstallation.
 
@@ -97,4 +145,3 @@ Original photographs from the 13 December 2026 inspection. Cropped where appropr
 ### 9466 — DART-SD410 underside, board connectors and PMIC.
 
 ![DART-SD410 underside, board connectors and PMIC.](9466-som-underside.jpg)
-

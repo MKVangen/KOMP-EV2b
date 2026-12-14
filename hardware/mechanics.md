@@ -43,3 +43,8 @@ Total: 25 identified screws (21 T8, 2 T6, 2 slotted), excluding VESA fasteners a
 - Original copper tape loses adhesion after peeling. Minimise removal and preserve the original shielding and any grounding paths. If replacement is needed, match its electrical properties. Loose conductive foil must not contact circuitry.
 
 The carrier was reinstalled during inspection. Final enclosure closure and post-reassembly electrical function are not documented. No permanent modifications were reported.
+
+## Additional photographic evidence
+
+- [Rear product label and DC input; individual unit code and QR code masked](../images/9413-product-label.jpg)
+- [Two stacked USB-A connector blocks and SIM slot](../images/9414-external-ports.jpg)

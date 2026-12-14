@@ -40,3 +40,12 @@ Before any connection, identify ground and measure signal levels with appropriat
 | TP5 | GND |
 
 TP3 function unknown. Camera pad numbers are independent of carrier pad numbers. No electrical measurements have been performed.
+
+## Additional photographic evidence
+
+- [Carrier underside: TP8, TP11 and TP18 markings](../images/9452-power-reset-test-points.jpg)
+- [Carrier underside: TP1 VCC_1V8_LVDS and TP31 GND](../images/9453-lvds-ground-test-points.jpg)
+- [UART TX/RX pads and nearby U17 and U6 markings](../images/9455-uart-ic-closeup.jpg)
+- [TP27 LOCAL_PWR and adjacent components](../images/9456-local-power-test-point.jpg)
+
+These photographs document visible labels and component placement only; they do not establish electrical characteristics.
