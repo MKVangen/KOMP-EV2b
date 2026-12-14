@@ -2,6 +2,8 @@
 
 Independent technical documentation of the No Isolation KOMP EV2b, based on physical inspection of a unit fitted with the EV2b Main rev 03 carrier board.
 
+![Front view of the KOMP EV2b](images/9416-front.jpg)
+
 ![Internal construction of the KOMP EV2b](images/9458-internal-overview.jpg)
 
 ## Overview
