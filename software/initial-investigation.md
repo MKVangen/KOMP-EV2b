@@ -1,6 +1,10 @@
 # Software reference notes
 
-Hardware inspection date: 13 December 2026. The original software configuration has not been verified. No boot inspection, serial console session, storage backup or firmware modification was performed during the documented inspection.
+Hardware inspection: 13 December 2026. External software investigation: 15–16 December 2026.
+
+The device reported software version 4.3.2 in the family app and on the post-reset registration screen. The iOS app reported version 3.0.0 (639). These identifiers do not establish the underlying OS or kernel version. No local shell, serial console session, storage backup or firmware modification was achieved during this investigation.
+
+See [USB and boot](usb-and-boot.md), [network behaviour](network-behaviour.md), [factory reset](factory-reset.md) and [ownership and reuse](ownership-and-reuse.md) for detailed observations.
 
 ## Reference resources
 
@@ -19,8 +23,8 @@ These resources describe the module or individual components, not the KOMP-speci
 | Original bootloader, OS, kernel and device tree | Unverified |
 | Installed RAM and eMMC capacities | Unverified |
 | Debug UART levels, baud rate and console availability | Unverified |
-| USB topology and peripheral configuration | Unverified |
-| Boot verification and recovery mechanisms | Unverified |
+| USB topology and peripheral configuration | Partially observed; electrical routing and enumeration unverified |
+| Boot verification and recovery mechanisms | Unverified; app-mediated factory reset tested separately |
 
 See [component inventory](../hardware/components.md) and [test point markings](../hardware/test-points.md) for physical evidence.
 

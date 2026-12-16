@@ -1,6 +1,6 @@
-# KOMP EV2b — Hardware Documentation
+# KOMP EV2b — Technical Documentation
 
-Independent technical documentation of the No Isolation KOMP EV2b, based on physical inspection of a unit fitted with the EV2b Main rev 03 carrier board.
+Independent technical documentation of the No Isolation KOMP EV2b, covering hardware architecture, external interfaces, software behaviour, boot accessibility, factory reset and device reuse. Findings are based on a unit fitted with the EV2b Main rev 03 carrier board.
 
 ![Front view of the KOMP EV2b](images/9416-front.jpg)
 
@@ -28,14 +28,18 @@ Processor and display specifications are based on identified component families;
 - [Mechanical construction and teardown observations](hardware/mechanics.md) — dimensions, enclosure, fasteners and disassembly details.
 - [Component inventory](hardware/components.md) — assemblies, integrated circuits, interfaces and manufacturer references.
 - [Test point markings](hardware/test-points.md) — carrier and camera board labels.
-- [Software reference notes](software/initial-investigation.md) — relevant development resources and unverified system characteristics.
+- [Software reference notes](software/initial-investigation.md) — software baseline, development resources and verification status.
+- [USB and boot investigation](software/usb-and-boot.md) — external input, removable media and reference boot software.
+- [Network behaviour](software/network-behaviour.md) — local network tests and outbound connection observations before and after reset.
+- [Factory reset](software/factory-reset.md) — authorised reset, re-enrolment and functional verification.
+- [Ownership and reuse](software/ownership-and-reuse.md) — administrative prerequisites and subscription limitations.
 - [Photographic documentation](images/README.md) — captioned photographic reference with identifying information redacted.
 
 ## Scope and limitations
 
-Physical inspection took place on 13 December 2026. Findings apply to the inspected hardware revision. Observed markings, measured dimensions, manufacturer specifications and inferred circuit functions are distinguished throughout the documentation.
+Physical inspection took place on 13 December 2026. External software and network testing took place on 15–16 December 2026. Findings apply to the inspected hardware revision. Observed markings, measured dimensions, manufacturer specifications and inferred circuit functions are distinguished throughout the documentation.
 
-Installed RAM and storage capacities, original software configuration, electrical characteristics of the debug interface and operating system compatibility remain unverified. No electrical testing or firmware modification was performed during the documented inspection.
+The installed application version was reported as 4.3.2. No working local shell or external boot method was identified under the documented test conditions. A factory reset and re-enrolment through an authorised administrator preserved the reported software version and Basic subscription on the inspected unit. Installed RAM and storage capacities, original bootloader, OS, kernel, debug interface characteristics and alternative operating system compatibility remain unverified. No firmware flashing, storage imaging or debug-interface electrical testing was performed.
 
 Disconnect power before disassembly. Test point labels alone do not establish safe electrical connection parameters.
 
