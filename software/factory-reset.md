@@ -22,6 +22,26 @@ After several users were removed from the device, their previously shared photog
 
 The English menu descriptions above are translations of the Norwegian app and vendor instructions. Registration keywords and device identifiers must be kept private.
 
+## Photographic record
+
+The following photographs document the observed post-reset registration sequence. Registration credentials and identifying profile details are masked. The photographs are otherwise unaltered apart from JPEG re-encoding and metadata removal.
+
+![Post-reset registration screen; registration keyword redacted; software version 4.3.2 visible.](../images/9600-post-reset-registration.jpg)
+
+*Figure 1. Post-reset registration screen; registration keyword redacted; software version 4.3.2 visible.*
+
+![Wi-Fi configuration screen with Bluetooth and Wi-Fi indicators.](../images/9601-wifi-configuration.jpg)
+
+*Figure 2. Wi-Fi configuration screen with Bluetooth and Wi-Fi indicators.*
+
+![Notification of one newly registered user.](../images/9602-registration-progress.jpg)
+
+*Figure 3. Notification of one newly registered user.*
+
+![New user displayed after registration; profile photograph and name redacted.](../images/9603-registration-complete.jpg)
+
+*Figure 4. New user displayed after registration; profile photograph and name redacted.*
+
 ## Observed results
 
 | Item | Before reset | After reset |

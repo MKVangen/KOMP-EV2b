@@ -1,6 +1,6 @@
 # Photographic reference
 
-Original photographs from the 13 December 2026 inspection. Cropped where appropriate; visible identifiers and machine-readable codes masked where identified. Source metadata removed. File prefixes retain the original photograph number. Black rectangles are privacy redactions, not physical features. These photographs document physical construction, not electrical test results.
+Original photographs from the 13 December 2026 inspection and the 16 December 2026 factory reset. Cropped where appropriate; visible identifiers and machine-readable codes masked where identified. Source metadata removed. File prefixes retain the original photograph number. Black rectangles and circles are privacy redactions, not physical features. Hardware photographs document physical construction, not electrical test results.
 
 ### 9413 — Rear product label and DC input; individual unit code and QR code masked.
 
@@ -145,3 +145,21 @@ Original photographs from the 13 December 2026 inspection. Cropped where appropr
 ### 9466 — DART-SD410 underside, board connectors and PMIC.
 
 ![DART-SD410 underside, board connectors and PMIC.](9466-som-underside.jpg)
+
+## Factory reset and re-enrolment — 16 December 2026
+
+### 9600 — Post-reset registration screen; registration keyword redacted; software version 4.3.2 visible.
+
+![Post-reset registration screen; registration keyword redacted; software version 4.3.2 visible.](9600-post-reset-registration.jpg)
+
+### 9601 — Wi-Fi configuration screen with Bluetooth and Wi-Fi indicators.
+
+![Wi-Fi configuration screen with Bluetooth and Wi-Fi indicators.](9601-wifi-configuration.jpg)
+
+### 9602 — Notification of one newly registered user.
+
+![Notification of one newly registered user.](9602-registration-progress.jpg)
+
+### 9603 — New user displayed after registration; profile photograph and name redacted.
+
+![New user displayed after registration; profile photograph and name redacted.](9603-registration-complete.jpg)
